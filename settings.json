@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "PerzaanLive",
+    "username": "KavinduBot",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 92591,
-    "version": "1.21.1"
+    "ip": "TechCraft112.aternos.me",
+    "port": 25565,
+    "version": "1.12.2"
   },
   "position": {
     "enabled": true,
@@ -18,7 +18,7 @@
   },
   "utils": {
     "auto-auth": {
-      "enabled": true,
+      "false": true,
       "password": "Perzuu"
     },
     "anti-afk": {
